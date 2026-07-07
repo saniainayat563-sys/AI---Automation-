@@ -1,0 +1,72 @@
+/* ============================================================
+   PROPOSAL PREVIEW PAGE
+   ============================================================ */
+
+.proposal-shell{
+  background: var(--bg-page-alt);
+  padding-block: var(--sp-8);
+}
+.proposal-doc{
+  max-width: 880px; margin-inline: auto;
+  background: var(--bg-surface); border: 1px solid var(--border-hair); border-radius: var(--r-lg);
+  padding: var(--sp-8);
+  box-shadow: var(--shadow-lg);
+}
+.proposal-toolbar{
+  max-width: 880px; margin: 0 auto var(--sp-5); display: flex; align-items: center; justify-content: space-between; gap: var(--sp-4); flex-wrap: wrap;
+}
+.proposal-id{ font-family: var(--font-mono); font-size: var(--fs-2xs); color: var(--text-low); }
+
+.proposal-head{ text-align: center; padding-bottom: var(--sp-6); border-bottom: 1px solid var(--border-hair); margin-bottom: var(--sp-6); }
+.proposal-head h1{ font-size: var(--fs-2xl); margin-block: var(--sp-4); }
+.proposal-head h1 .accent{ color: var(--gold); }
+.proposal-head p{ color: var(--text-mid); font-size: var(--fs-md); max-width: 620px; margin-inline: auto; }
+
+.proposal-cols{ display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-5); margin-bottom: var(--sp-6); }
+.proposal-block{ border-radius: var(--r-md); padding: var(--sp-5); }
+.proposal-block.problem{ background: var(--danger-dim); border: 1px solid rgba(241,89,110,.25); }
+.proposal-block.solution{ background: rgba(231,169,60,.08); border: 1px solid rgba(231,169,60,.25); }
+.proposal-block h3{ display: flex; align-items: center; gap: .5em; font-size: var(--fs-md); margin-bottom: var(--sp-3); }
+.proposal-block.problem h3{ color: var(--danger); }
+.proposal-block.solution h3{ color: var(--gold); }
+.proposal-block p, .proposal-block li{ font-size: var(--fs-sm); color: var(--text-mid); }
+.proposal-block ul{ display: flex; flex-direction: column; gap: var(--sp-2); }
+.proposal-block li{ display: flex; gap: .6em; }
+.proposal-block li::before{ content: "✓"; color: var(--gold); font-weight: 700; flex-shrink: 0; }
+
+.tools-grid{ display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--sp-4); margin-bottom: var(--sp-6); }
+.tool-card{
+  display: flex; gap: var(--sp-3); align-items: flex-start;
+  background: var(--bg-surface-3); border: 1px solid var(--border-hair); border-radius: var(--r-md); padding: var(--sp-4);
+}
+.tool-card .tool-icon{ width: 42px; height: 42px; border-radius: var(--r-sm); background: rgba(231,169,60,.14); color: var(--gold); display: grid; place-items: center; flex-shrink: 0; }
+.tool-card h4{ font-size: var(--fs-sm); color: var(--text-hi); margin: 0 0 4px; }
+.tool-card p{ font-size: var(--fs-xs); color: var(--text-low); margin: 0; }
+
+.roadmap-grid{ display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--sp-4); margin-bottom: var(--sp-6); }
+.roadmap-step{ background: var(--bg-surface-3); border: 1px solid var(--border-hair); border-radius: var(--r-md); padding: var(--sp-4); }
+.roadmap-step.active{ background: linear-gradient(180deg, var(--gold-300), var(--gold-600)); border-color: transparent; }
+.roadmap-step.active *{ color: var(--text-on-accent) !important; }
+.roadmap-step .num{
+  width: 30px; height: 30px; border-radius: 50%; background: var(--bg-surface); color: var(--gold);
+  display: grid; place-items: center; font-weight: 700; font-size: var(--fs-xs); margin-bottom: var(--sp-3);
+}
+.roadmap-step h4{ font-size: var(--fs-sm); color: var(--text-hi); margin: 0 0 4px; }
+.roadmap-step p{ font-size: var(--fs-xs); color: var(--text-low); margin: 0; }
+
+.invest-table{ margin-bottom: var(--sp-6); }
+.invest-table table{ font-size: var(--fs-sm); }
+.invest-total td{ font-weight: 700; color: var(--text-hi); border-top: 2px solid var(--border-soft); }
+
+.proposal-footer-actions{ display: flex; justify-content: center; gap: var(--sp-4); padding-top: var(--sp-6); border-top: 1px solid var(--border-hair); flex-wrap: wrap; }
+
+@media (max-width: 780px){
+  .proposal-doc{ padding: var(--sp-5); }
+  .proposal-toolbar{ align-items: stretch; }
+  .proposal-toolbar > div{ width: 100%; justify-content: space-between; flex-wrap: wrap; }
+  .proposal-cols, .tools-grid{ grid-template-columns: 1fr; }
+  .roadmap-grid{ grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 480px){
+  .roadmap-grid{ grid-template-columns: 1fr; }
+}

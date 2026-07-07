@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Submit Your Requirement — Tijarat AI</title>
+<meta name="description" content="Tell Tijarat AI about your business so we can design a tailored automation plan for you.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/nav-footer.css">
+<style>
+  .form-shell{ padding-block: var(--sp-8); }
+  .form-head{ max-width: 620px; margin: 0 auto var(--sp-7); text-align:center; }
+  .form-head h1{ font-size: var(--fs-2xl); margin-top: var(--sp-4); }
+  .form-card{ max-width: 760px; margin-inline:auto; }
+  .error-outline{ outline: 1px solid var(--danger); border-radius: var(--r-md); padding: var(--sp-3); }
+  .steps-mini{ display:flex; justify-content:center; gap: var(--sp-6); margin-bottom: var(--sp-7); flex-wrap:wrap;}
+  .steps-mini .step{ display:flex; align-items:center; gap:.5em; font-size: var(--fs-xs); color: var(--text-low); }
+  .steps-mini .step b{ width:22px;height:22px;border-radius:50%;background:var(--bg-surface-3);color:var(--text-mid);display:grid;place-items:center;font-size:var(--fs-2xs); }
+  .steps-mini .step.done b{ background: var(--gold); color: var(--text-on-accent); }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <nav class="container site-nav" aria-label="Primary">
+    <a href="landing.html" class="brand"><span class="brand-mark">T</span>Tijarat AI</a>
+    <div class="nav-links" id="navLinks">
+      <a href="landing.html#services">Services</a>
+      <a href="landing.html#solutions">Solutions</a>
+      <a href="landing.html#process">Process</a>
+      <a href="dashboard.html">Client Login</a>
+      <div class="nav-cta nav-cta-mobile">
+        <a href="form.html" class="btn btn-primary btn-block">Get Started</a>
+      </div>
+    </div>
+    <div class="nav-cta">
+      <a href="dashboard.html" class="btn btn-ghost">Client Login</a>
+      <a href="form.html" class="btn btn-primary active">Get Started</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </nav>
+</header>
+
+<main id="main" class="form-shell">
+  <div class="container">
+    <div class="form-head">
+      <span class="eyebrow">Client Requirement Form</span>
+      <h1>Design your next AI automation journey.</h1>
+      <p>Share your business goals, preferred channels and current bottlenecks. Tijarat AI will turn this into a clear, proposal-ready roadmap within one business day.</p>
+    </div>
+
+    <div class="steps-mini" aria-hidden="true">
+      <div class="step done"><b>✓</b> Visitor</div>
+      <div class="step done"><b>2</b> Requirement Form</div>
+      <div class="step"><b>3</b> Team Review</div>
+      <div class="step"><b>4</b> Proposal</div>
+    </div>
+
+    <div class="card form-card">
+      <form id="requirementForm" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="fullName">Full Name <span class="req">*</span></label>
+            <input class="input" type="text" id="fullName" name="fullName" placeholder="e.g. Sarah Jenkins" autocomplete="name" required>
+            <span class="error-msg" aria-live="polite">⚠ Please enter your full name.</span>
+          </div>
+          <div class="field">
+            <label for="company">Company / Business Name <span class="req">*</span></label>
+            <input class="input" type="text" id="company" name="company" placeholder="e.g. Acme Solutions" autocomplete="organization" required>
+            <span class="error-msg" aria-live="polite">⚠ Please enter your company name.</span>
+          </div>
+          <div class="field">
+            <label for="email">Email Address <span class="req">*</span></label>
+            <input class="input" type="email" id="email" name="email" placeholder="you@company.com" autocomplete="email" required>
+            <span class="error-msg" aria-live="polite">⚠ Please enter a valid email address.</span>
+          </div>
+          <div class="field">
+            <label for="phone">Phone Number <span class="hint">(optional)</span></label>
+            <input class="input" type="tel" id="phone" name="phone" placeholder="+92 300 1234567" autocomplete="tel">
+            <span class="error-msg" aria-live="polite">⚠ Please enter a valid phone number.</span>
+          </div>
+
+          <div class="field full">
+            <label for="businessType">Business Type <span class="req">*</span></label>
+            <select class="select" id="businessType" name="businessType" required>
+              <option value="">Select your industry…</option>
+              <option>E-commerce</option>
+              <option>Retail</option>
+              <option>SaaS / Software</option>
+              <option>Healthcare</option>
+              <option>Manufacturing</option>
+              <option>Finance</option>
+              <option>Food &amp; Beverage</option>
+              <option>Logistics</option>
+              <option>Professional Services</option>
+              <option>Other</option>
+            </select>
+            <span class="error-msg" aria-live="polite">⚠ Please select your business type.</span>
+          </div>
+
+          <div class="field full">
+            <label>Preferred Communication Channels <span class="req">*</span></label>
+            <div class="checkbox-group" id="channelsGroup">
+              <label class="chip-check"><input type="checkbox" name="channels" value="WhatsApp"> WhatsApp</label>
+              <label class="chip-check"><input type="checkbox" name="channels" value="Website Chat"> Website Chat</label>
+              <label class="chip-check"><input type="checkbox" name="channels" value="Email"> Email</label>
+              <label class="chip-check"><input type="checkbox" name="channels" value="Instagram/Facebook"> Instagram / Facebook</label>
+              <label class="chip-check"><input type="checkbox" name="channels" value="Phone Call"> Phone Call</label>
+            </div>
+            <span class="error-msg" id="channelsError">⚠ Please select at least one channel.</span>
+          </div>
+
+          <div class="field full">
+            <label for="problems">Current Problems / Challenges <span class="req">*</span></label>
+            <textarea class="textarea" id="problems" name="problems" placeholder="What manual work or bottlenecks are slowing your team down today?" required></textarea>
+            <span class="error-msg" aria-live="polite">⚠ Please describe your challenge (min. 20 characters).</span>
+          </div>
+
+          <div class="field full">
+            <label for="budgetRange">Estimated Monthly Automation Budget</label>
+            <div class="range-row">
+              <input type="range" id="budgetRange" min="0" max="5" step="1" value="0">
+              <span class="range-value" id="budgetValue">$500 - $1,000</span>
+            </div>
+          </div>
+
+          <div class="field full">
+            <label for="goal">Primary Automation Goal <span class="req">*</span></label>
+            <textarea class="textarea" id="goal" name="goal" placeholder="What outcome would make this project a success? e.g. reduce response time, increase qualified leads…" required></textarea>
+            <span class="error-msg" aria-live="polite">⚠ Please describe your goal (min. 15 characters).</span>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Submit Requirement →</button>
+        <p class="hint" style="text-align:center;margin-top:var(--sp-3);">This requirement is saved locally in your browser and appears in the Tijarat AI CRM and dashboard demo.</p>
+      </form>
+
+      <div class="success-panel" id="successPanel">
+        <div class="icon-circle">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+        </div>
+        <h2>Thank you — your requirement was submitted!</h2>
+        <p style="max-width:460px;margin-inline:auto;">Your requirement was submitted successfully and saved locally in the browser so it can be reviewed in the Tijarat AI CRM demo.</p>
+        <div style="max-width:420px;margin:var(--sp-6) auto 0;text-align:left;" id="submissionSummary"></div>
+        <div style="display:flex;justify-content:center;gap:var(--sp-3);flex-wrap:wrap;margin-top:var(--sp-6);">
+          <a href="crm.html" class="btn btn-primary" id="viewCrmLink">View CRM Workspace</a>
+          <button class="btn btn-outline" id="resetFormBtn">Submit Another Requirement</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-bottom" style="border-top:none;padding-top:0;">
+      <span>© <span class="js-year"></span> Tijarat AI. Intelligence in Motion.</span>
+      <a href="landing.html">← Back to home</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/nav.js"></script>
+<script src="js/data-loader.js"></script>
+<script src="js/form.js"></script>
+</body>
+</html>

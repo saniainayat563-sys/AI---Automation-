@@ -1,0 +1,97 @@
+/* ============================================================
+   TIJARAT AI — DESIGN TOKENS
+   Central source of truth for color, type, spacing and motion.
+   Every other stylesheet reads from these custom properties only.
+   ============================================================ */
+
+:root{
+  /* ---------- Color: surfaces ---------- */
+  --bg-page:        #0A0D14;   /* app background, near-black navy   */
+  --bg-page-alt:     #0D1119;   /* alternate section background      */
+  --bg-panel:        #12151F;   /* sidebar / navbar solid panels      */
+  --bg-surface:      #161A26;   /* card surface                       */
+  --bg-surface-2:    #1B2030;   /* nested / hovered card surface       */
+  --bg-surface-3:    #20263A;   /* input fields, table head            */
+  --border-hair:     #232A3D;   /* 1px hairlines                      */
+  --border-soft:     #2A3147;   /* slightly stronger borders           */
+
+  /* ---------- Color: text ---------- */
+  --text-hi:         #F4F6FB;   /* headings / high emphasis            */
+  --text-mid:        #B7BECE;   /* body copy                           */
+  --text-low:        #7C8398;   /* captions, placeholders              */
+  --text-on-accent:  #191204;   /* text placed on gold surfaces        */
+
+  /* ---------- Color: brand ---------- */
+  --gold-100:        #FCEBC9;
+  --gold-300:        #F0C171;
+  --gold:            #E7A93C;   /* primary brand accent                */
+  --gold-600:        #CE8B22;
+  --gold-800:        #93611A;
+
+  --azure:           #4C8CF5;   /* secondary accent — links, info      */
+  --azure-dim:       #294B86;
+
+  /* ---------- Color: status ---------- */
+  --success:         #35C97F;
+  --success-dim:     rgba(53,201,127,.14);
+  --warning:         #F0A83C;
+  --warning-dim:     rgba(240,168,60,.14);
+  --danger:          #F1596E;
+  --danger-dim:      rgba(241,89,110,.14);
+  --info:            #4C8CF5;
+  --info-dim:        rgba(76,140,245,.14);
+  --neutral-dim:     rgba(183,190,206,.12);
+
+  /* ---------- Typography ---------- */
+  --font-display: 'Space Grotesk', 'Segoe UI', system-ui, sans-serif;
+  --font-body:    'Inter', 'Segoe UI', system-ui, sans-serif;
+  --font-mono:    'JetBrains Mono', 'Consolas', monospace;
+
+  --fs-2xs: .6875rem;   /* 11px */
+  --fs-xs:  .8125rem;   /* 13px */
+  --fs-sm:  .9375rem;   /* 15px */
+  --fs-md:  1rem;       /* 16px */
+  --fs-lg:  1.25rem;    /* 20px */
+  --fs-xl:  1.75rem;    /* 28px */
+  --fs-2xl: 2.5rem;     /* 40px */
+  --fs-3xl: 3.5rem;     /* 56px */
+
+  /* ---------- Spacing scale ---------- */
+  --sp-1: .25rem;
+  --sp-2: .5rem;
+  --sp-3: .75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.5rem;
+  --sp-6: 2rem;
+  --sp-7: 3rem;
+  --sp-8: 4rem;
+  --sp-9: 6rem;
+
+  /* ---------- Radius & elevation ---------- */
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 18px;
+  --r-pill: 999px;
+
+  --shadow-sm: 0 2px 8px rgba(0,0,0,.25);
+  --shadow-md: 0 8px 24px rgba(0,0,0,.35);
+  --shadow-lg: 0 20px 60px rgba(0,0,0,.45);
+  --shadow-gold: 0 8px 24px rgba(231,169,60,.25);
+
+  /* ---------- Motion ---------- */
+  --ease: cubic-bezier(.4,0,.2,1);
+  --dur-fast: .15s;
+  --dur-med: .3s;
+  --dur-slow: .6s;
+
+  /* ---------- Layout ---------- */
+  --sidebar-w: 264px;
+  --sidebar-w-collapsed: 84px;
+  --container-w: 1240px;
+  --navbar-h: 76px;
+}
+
+@media (prefers-color-scheme: light){
+  /* Project is intentionally a fixed dark theme (brand direction);
+     token block kept here for future light-mode work. */
+}

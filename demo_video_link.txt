@@ -1,0 +1,17 @@
+Demo Video Link
+================
+
+Candidate: Sania Inayat
+Project: Tijarat AI — AI Automation Client Portal (UI/UX + Frontend MVP)
+
+Video link (2-4 minute walkthrough): https://your-demo-hosting-link.com/tijarat-ai-demo
+
+Suggested walkthrough structure:
+1. (0:00) Landing page — hero, services, process, responsive nav on mobile width
+2. (0:30) Client Requirement Form — show validation errors, then a valid submission and success panel
+3. (1:15) Admin Dashboard — KPI cards, trend chart, workflows, urgent follow-ups
+4. (2:00) Leads / CRM — search, filter by status/priority, open a lead's detail drawer, export CSV
+5. (2:45) Proposal Preview — switch between proposals, show the investment breakdown, use Print/Save as PDF
+6. (3:15) Quick look at the code structure (css/, js/, data/) and the README
+
+Note: Replace the bracketed placeholder above with the actual hosted video link before final submission.
